@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light only">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Roboto:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style type="text/css">
+        a{
+            text-decoration: none;
+            padding: 0;
+            margin: 0;
+        }
+        img {
+            max-width: 100%;
+        }
+        img+div{
+            display:none;
+            height: 0 !important;
+            width: 0 !important;
+        }
+        table {
+            box-sizing: border-box;
+        }
+        @media only screen and (max-width: 800px) {
+            .mobile-bg {
+                width: 100% !important;
+                padding: 25px !important;
+            }
+            .mobile {
+                display: table !important;
+            }
+            .desktop {
+                display: none !important;
+            }
+            .mobile-bg-whole{
+                padding: 20px !important;
+            }
+            .mobile-bg-hero{
+                padding: 15px 20px 190px !important;
+            }
+            .mobile_cell{
+                display: table-cell !important;
+            }
+            .no-bg{
+                background: transparent !important;
+            }
+            .mobile-bg-no_padding{
+                padding: 0 20px 20px !important;
+            }
+            .font_regular{
+                font-size: 30px !important;
+            }
+            .font_title{
+                font-size: 36px !important;
+            }
+            .hidden_mobie{
+                display: none !important;
+            }
+            .mobile-bg-cover{
+                background-size: cover !important;
+            }
+            .mobile-bg-none{
+                background: none !important;
+            }
+            .mobile_footer_bg{
+                padding: 48px 20px 110px !important;
+            }
+            .hide_border{
+                border-right: none !important;
+            }
+        }
+        @media only screen and (max-device-width: 800px){
+            .mobile-bg {
+                width: 100% !important;
+                padding: 25px !important;
+            }
+            .mobile-bg-whole{
+                padding: 20px !important;
+            }
+            .mobile-bg-hero{
+                padding: 15px 20px 190px !important;
+            }
+            .mobile {
+                display: table !important;
+            }
+            table.mobile {
+                display: table !important;
+            }
+            .desktop {
+                display: none !important;
+            }
+            .mobile_cell{
+                display: table-cell !important;
+            }
+            .no-bg{
+                background: transparent !important;
+            }
+            .mobile-bg-no_padding{
+                padding: 0 20px 20px !important;
+            }
+            .font_regular{
+                font-size: 30px !important;
+                line-height: 34px !important;
+            }
+            .hidden_mobie{
+                display: none !important;
+            }
+            .mobile-bg-cover{
+                background-size: cover !important;
+            }
+            .mobile-bg-none{
+                background: none !important;
+            }
+            .mobile_footer_bg{
+                padding: 48px 20px 110px !important;
+            }
+            .hide_border{
+                border-right: none !important;
+            }
+        }
+        @media only screen and (max-width: 420px) {
+            .font_small{
+                font-size: 20px !important;
+                line-height: 26px !important;
+            }
+            .font_medium{
+                font-size: 26px !important;
+                line-height: 30px !important;
+            }
+            .block{
+                display: block !important;
+                margin: 0 auto 10px !important;
+            }
+            .row_padding{
+                padding: 4px 12px !important;
+            }
+        }
+        @media only screen and (max-device-width: 420px){
+            .font_small{
+                font-size: 20px !important;
+                line-height: 26px !important;
+            }
+            .font_medium{
+                font-size: 26px !important;
+                line-height: 30px !important;
+            }
+            .block{
+                display: block !important;
+                margin: 0 auto 10px !important;
+            }
+        }
+
+        u + .body .gmail-blend-screen-white { background:#fff; mix-blend-mode:difference; }
+        u + .body .gmail-blend-screen { background:#fff; mix-blend-mode:difference; }
+
+        u + .body .gmail-blend-difference { background:#000; mix-blend-mode:difference; }
+
+        u + .body .gmail-blend-screen-black { background:#000; mix-blend-mode:screen; }
+        u + .body .gmail-blend-screen-diff-black { background:#000; mix-blend-mode:difference; }
+        u + .body .gmail_color{color: #ffea00 !important;}
+        u + .body .gmail_color_red{color: #ff0000 !important;}
+    </style>
+</head>
+<body class="body" style="margin:0;padding:0;text-align:center;width: 100%;position: relative;z-index:1000000">
+<table cellspacing="0" style="max-width:800px;margin:auto;text-align:center; padding: 0;" width="100%">
+    <tr>
+        <td style="margin:0;padding:0" >
+            <table cellspacing="0" style="width:100%;text-align:center;line-height:1.8em;font-size:15px;color: #1c1c1c;font-family: 'Roboto','Open Sans',sans-serif;background-color:#fff;background-image: linear-gradient(0deg, #fff 0%, #fff 100%);">
+                <tr>
+                    <td width="100%" style="width: 100%">
+                        <div style="display: none;"></div>
+                        <table class="desktop" border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;background-image:url(https://realtyna.com/newsletter/february/hero_bg.jpg);background-repeat: no-repeat;background-size: cover;background-position: top center;padding: 25px 64px 102px">
+                            <tr>
+                                <td width="100%" style="width: 100vw" align="center">
+                                    <a href="https://realtyna.com?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="border: none">
+                                        <img width="59" src="https://realtyna.com/wp-content/uploads/2019/05/logo-white.png" style="" alt="Realtyna">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr><td height="40"></td></tr>
+                            <tr>
+                                <td width="50%" align="left">
+                                    <p class="font_title" style="font-family:'Roboto','Open Sans',sans-serif;font-size:38px;font-weight:700;line-height:normal !important;text-align: left;color:#fff !important;margin: 20px 0;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #fff !important;display: block;line-height: normal">
+                                            <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                                <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                    MLS/IDX Integration<br>
+                                                    with Houzez
+                                                </span>
+                                            </span>
+                                        </a>
+                                    </p>
+                                    <p class="font_regular" style="font-family:'Roboto','Open Sans',sans-serif;font-size:34px;font-weight:500;line-height:normal !important;text-align: left;color:#00ffc6 !important;margin: 0 0 20px;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #00ffc6 !important;display: block;line-height: normal">
+                                        <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                            <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                 Now at No Setup Cost!
+                                            </span>
+                                        </span>
+                                        </a>
+                                    </p>
+                                    <p class="font_regular" style="font-family:'Roboto','Open Sans',sans-serif;font-size:28px;font-weight:500;line-height:normal !important;text-align: left;color:#fff !important;margin: 0;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #fff !important;display: block;line-height: normal">
+                                        <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                            <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                 Valid till the end of August.
+                                            </span>
+                                        </span>
+                                        </a>
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                        <table class="mobile" border="0" cellpadding="0" cellspacing="0" width="100%" style="width: 100%;background-image: radial-gradient(#c476e3 0%, #2f337d8f 70%, #2f337d 100%), linear-gradient(270deg, #3483F2 21.68%, #5F1CC9 95.16%);background-repeat: no-repeat;background-size: cover;background-position: top center;padding: 25px 30px 60px;display: none">
+                            <tr>
+                                <td width="100%" style="width: 100vw" align="center">
+                                    <a href="https://realtyna.com?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="border: none">
+                                        <img width="59" src="https://realtyna.com/wp-content/uploads/2019/05/logo-white.png" style="" alt="Realtyna">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr><td height="40"></td></tr>
+                            <tr>
+                                <td align="center" style="padding: 0 15px">
+                                    <p class="font_title" style="font-family:'Roboto','Open Sans',sans-serif;font-size:38px;font-weight:700;line-height:normal !important;text-align: center;color:#fff !important;margin: 20px 0 10px;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #fff !important;display: block;line-height: normal">
+                                            <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                                <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                    MLS/IDX Integration with Houzez
+                                                </span>
+                                            </span>
+                                        </a>
+                                    </p>
+                                    <p class="font_regular" style="font-family:'Roboto','Open Sans',sans-serif;font-size:34px;font-weight:500;line-height:normal !important;text-align: center;color:#00ffc6 !important;margin: 0 0 10px;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #00ffc6 !important;display: block;line-height: normal">
+                                        <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                            <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                 Now at No Setup Cost!
+                                            </span>
+                                        </span>
+                                        </a>
+                                    </p>
+                                    <p class="font_regular" style="font-family:'Roboto','Open Sans',sans-serif;font-size:28px;font-weight:500;line-height:normal !important;text-align: center;color:#fff !important;margin: 0;display: block;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #fff !important;display: block;line-height: normal">
+                                        <span class="gmail-blend-screen-black" style="padding: 0;border: 0">
+                                            <span class="gmail-blend-screen-diff-black" style="padding: 0;border: 0">
+                                                Valid till the end of August.
+                                            </span>
+                                        </span>
+                                        </a>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr><td height="40"></td></tr>
+                            <tr>
+                                <td width="100%" style="width: 100vw" align="center">
+                                    <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="border: none">
+                                        <img width="354" src="https://realtyna.com/newsletter/february/mls_on_the_fly.png" style="" alt="MLS On the Fly&trade;">
+                                    </a>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td class="mobile-bg-no_padding" style="padding: 0 55px;">
+                        <table width="100%">
+                            <tr><td height="60"></td></tr>
+                            <tr>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:30px;letter-spacing:normal;text-align: left;color:#170A4C !important;margin: 0;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                We are thrilled to announce that our flagship IDX service, <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="border: none;font-weight: 700;color: #170A4C">MLS On The Fly&trade;</a>, is now available for <a href="https://houzez.co/mls-idx/" style="font-weight:bold;color: #170A4C">Houzez plugin</a> users with a <b style="font-style: italic">100% setup fee waiver!</b> Originally priced at $1800, this MLS integration offers you unparalleled features such as:
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr><td height="40"></td></tr>
+                <tr>
+                    <td class="mobile-bg-no_padding" style="padding: 0 80px;">
+                        <table width="100%" style="width: 100%" cellspacing="0" border="0">
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Fast Page Load Speed
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Live MLS Search & Listings
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Dedicated URL for Each Listing Under The Website Domain Name
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Optimized SEO
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Search Engine Indexable Listing Pages
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Search Engine Indexable Embeddable Search Results
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Search Multiple MLSs in One Search
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                RESO Data Dictionary Compliant
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr valign="middle">
+                                <td align="left" width="22">
+                                    <img width="22" src="https://realtyna.com/newsletter/june/tick_icon.png" alt="check">
+                                </td>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: left;color:#170A4C !important;margin: 0 0 10px 5px;display: block;">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                Normalized MLS Fields
+                                            </span>
+                                        </span>
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr><td height="60"></td></tr>
+                <tr>
+                    <td>
+                        <table border="0" style="width:100%;padding: 45px 100px 0;background-image: url(https://realtyna.com/newsletter/february/offer_bg.png);background-repeat:no-repeat;background-position: center top;background-size: contain" class="mobile-bg-whole mobile-bg-cover" width="100%">
+                            <tr>
+                                <td>
+                                    <p style="font-family: 'Roboto','Open Sans',sans-serif;font-size: 28px;font-weight: 600;color: #fff;line-height: normal;margin: 0;margin-bottom: 30px;">
+                                        <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #fff !important;display: block;line-height: normal">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-black">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">Why Choose MLS On The Fly&trade;?</span>
+                                        </span>
+                                        </a>
+                                    </p>
+                                </td>
+                            </tr>
+                            <tr style="border-radius: 20px">
+                                <td>
+                                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                        <tr>
+                                            <td>
+                                                <table width="100%" class="mobile-bg-whole" style="background:#fff;width:100%;border-radius: 20px;border: 4px solid #EBF3FE;padding: 32px 25px 21px">
+                                                    <tr>
+                                                        <td align="center">
+                                                            <p class="" style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:28px;text-align: center;color:#170A4C !important;margin: 0 auto 8px;display: block;">
+                                                                <a href="https://realtyna.com/mls-on-the-fly?utm_source=newsletter&utm_medium=email&utm_campaign=mls_houzez_july" style="color: #170A4C !important;display: block;">
+                                                                    With Realtyna's <b>MLS On The Fly&trade;</b>, you can streamline your real estate processes, enhance your website's functionality, and provide your clients with the most up-to-date property listings effortlessly.
+                                                                </a>
+                                                            </p>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr><td height="60"></td></tr>
+                <tr>
+                    <td class="mobile-bg-no_padding" style="padding: 0 55px;">
+                        <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                            <tr>
+                                <td>
+                                    <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:600;line-height:26px;letter-spacing:normal;text-align: left;color:#170A4C !important;margin: 0 0 32px;text-decoration: underline">
+                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                            <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                               How to Get Started?
+                                            </span>
+                                        </span>
+                                    </p>
+                                    <ol style="font-size: 18px;padding-left: 20px;">
+                                        <li>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:600;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 5px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Sign Up and Subscribe:
+                                                    </span>
+                                                </span>
+                                            </p>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:400;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 15px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Sign up at <a href="https://dashboard.realtyfeed.com/">https://dashboard.realtyfeed.com/</a> and subscribe to the Pro plan for $1/month + DEMO data package for $0/month.
+                                                    </span>
+                                                </span>
+                                            </p>
+                                            <a href="https://vimeo.com/929542989">
+                                                <img src="https://realtyna.com/newsletter/july/dashboard_realtyfeed1.png" width="550" alt="Realtyfeed dashboard" style="margin:20px auto;border:5px solid #f1faff;border-radius: 5px;padding: 2px 0;">
+                                            </a>
+                                        </li>
+                                        <li>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:600;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 5px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Install the DEMO Data:
+                                                    </span>
+                                                </span>
+                                            </p>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:400;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 15px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Follow the instructions to install the DEMO data by visiting:<br> <a href="https://support.realtyna.com/index.php?/Knowledgebase/Article/View/863/0/how-to-setup-mls-on-the-fly-on-your-website">How to Setup MLS On The Fly&trade; on Your Website</a>
+                                                    </span>
+                                                </span>
+                                            </p>
+                                        </li>
+                                        <li>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:600;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 5px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Upgrade to Real MLS Data:
+                                                    </span>
+                                                </span>
+                                            </p>
+                                            <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:400;line-height:normal !important;text-align: left;color:#1c1c1c !important;margin: 0 0 15px;display: block;">
+                                                <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                    <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                        Once the demo data is installed, purchase the real MLS data package, and your website will be automatically updated with MLS data.
+                                                    </span>
+                                                </span>
+                                            </p>
+                                        </li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <table class="mobile-bg-whole" border="0" style="width:100%;padding: 40px 50px 40px 64px;background: url(https://realtyna.com/newsletter/december/include_bg2.png);background-repeat: no-repeat;background-size: auto;background-position: bottom left;" width="100%">
+                            <tr>
+                                <td align="center">
+                                    <a href="https://realtyna.com/shop/bundles?utm_source=newsletter&utm_medium=email&utm_campaign=december_offer" style="color: #fff !important;display: block;line-height: normal;margin-top: 50px">
+                                        <img src="https://realtyna.com/newsletter/december/limited_offer1.png" width="444" alt="Limited Offer">
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>
+                                    <table width="100%">
+                                        <tr>
+                                            <td style="padding:0 30px">
+                                                <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:24px;font-weight:700;line-height:normal;letter-spacing:normal;text-align: left;color:#170A4C !important;margin: 0 0 20px;">
+                                                    <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                        <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                            Limited-Time Offer
+                                                        </span>
+                                                    </span>
+                                                </p>
+                                                <p class="font_small" style="font-family:'Roboto','Open Sans',sans-serif;font-size:20px;font-weight:400;line-height:1.45;letter-spacing:normal;text-align: left;color:#170A4C !important;margin: 0;">
+                                                    <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                                        <span style="padding: 0;border: 0" class="gmail-blend-screen">
+                                                            <span style="color: #da0d0e;font-weight: 700">Act Fast!</span> This exclusive offer is valid only until the end of August. Don't miss out on this opportunity to elevate your real estate website with cutting-edge MLS integration!
+                                                        </span>
+                                                    </span>
+                                                </p>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+                <tr><td height="40"></td></tr>
+                <tr>
+                    <td>
+                        <a href="https://dashboard.realtyfeed.com/" style="display:inline-block;background-color: #0BA391;background-image:linear-gradient(133deg, #0BA391 0%, #3CBA5F 100%);color: #fff;padding:16px 32px;font-family: 'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:500;line-height:20px;border-radius:40px;">
+                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-black">
+                                <span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">
+                                    Sign Up Now
+                                </span>
+                            </span>
+                        </a>
+                    </td>
+                </tr>
+                <tr><td height="80"></td></tr>
+                <tr>
+                    <td style="padding: 0 20px 60px">
+                        <p style="font-family:'Roboto','Open Sans',sans-serif;font-size:18px;font-weight:600;line-height:normal;letter-spacing:normal;text-align: center;color:#0C0545 !important;margin: 0 0 15px;">
+                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-white">
+                                <span style="padding: 0;border: 0" class="gmail-blend-screen">If you have any questions or need assistance, contact us <br>at email <a style="color: #1066E9" href="mailto:info@realtyna.com">info@realtyna.com</a> or <a style="color: #1066E9" href="tel:6503360000">650-336-0000</a>.</span>
+                            </span>
+                        </p>
+                    </td>
+                </tr>
+                <tr><td height="20"></td></tr>
+                <!--Stay Connected-->
+                <tr>
+                    <td>
+                        <table border="0" cellpadding="0" width="100%" style="padding: 0 0 20px 0;background-color:#0d1561;background-image:linear-gradient(179.21deg, #8278DA -96.36%, #0D1561 98.72%); ">
+                            <tr align="center">
+                                <td width="100%" align="center">
+                                    <table border="0" cellpadding="0" cellspacing="10" width="100%">
+                                        <tr align="center">
+                                            <td class="" align="center">
+                                                <div class="" style="padding: 0;border: none">
+                                                    <p style="font-family: 'Roboto','Open Sans',sans-serif;font-size: 16px;font-weight: 400;color: #fff;margin-top: 40px">
+                                                        <span  style="padding: 0;border: 0" class="gmail-blend-screen-black">
+                                                            <span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">Stay connected for tips, updates and resources.</span>
+                                                        </span>
+                                                    </p>
+                                                    <div style="text-align: left;display: inline-block">
+                                                        <a class="" href="mailto:info@realtyna.com" style="font-size:14px;font-weight: 700;text-decoration:none;color:#fff !important;width: 100%;display:block;font-family: 'Open Sans',sans-serif;line-height: 20px;margin-bottom: 10px" target="_blank">
+                                                            <img src="https://realtyna.com/newsletter/social/email.png" alt="email" width="22" style="vertical-align: middle;padding-right: 10px;margin-bottom: 2px">
+                                                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-black"><span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">info@realtyna.com</span></span>
+                                                        </a>
+                                                        <!--[if mso]>
+                                                        <p></p>
+                                                        <![endif]-->
+                                                        <a class="" href="tel:6503360000" style="font-size:14px;font-weight: 700;text-decoration:none;color:#fff !important;width: 100%;display:block;font-family: 'Open Sans',sans-serif;line-height: 20px" target="_blank">
+                                                            <img src="https://realtyna.com/newsletter/social/phone.png" alt="phone" width="24" style="vertical-align: middle;padding-right: 10px;margin-bottom: 2px">
+                                                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-black"><span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">650-336-0000</span></span>
+                                                        </a>
+                                                    </div>
+                                                    <!--[if mso]>
+                                                    <div style="text-align: center;display: inline-block">
+                                                        <a class="" href="mailto:info@realtyna.com" style="font-size:14px;font-weight: 700;text-decoration:none;color:#fff !important;width: 100%;display:block;font-family: 'Open Sans',sans-serif;line-height: 20px;margin-bottom: 10px" target="_blank">
+                                                            <img src="https://realtyna.com/newsletter/social/email.png" alt="email" width="22" style="vertical-align: middle;padding-right: 10px;margin-bottom: 2px">
+                                                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-black"><span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">info@realtyna.com</span></span>
+                                                        </a>
+                                                        <p></p>
+                                                        <a class="" href="tel:6503360000" style="font-size:14px;font-weight: 700;text-decoration:none;color:#fff !important;width: 100%;display:block;font-family: 'Open Sans',sans-serif;line-height: 20px" target="_blank">
+                                                            <img src="https://realtyna.com/newsletter/social/phone.png" alt="phone" width="24" style="vertical-align: middle;padding-right: 10px;margin-bottom: 2px">
+                                                            <span  style="padding: 0;border: 0" class="gmail-blend-screen-black"><span style="padding: 0;border: 0" class="gmail-blend-screen-diff-black">(650) 336-0000</span></span>
+                                                        </a>
+                                                    </div>
+                                                    <![endif]-->
+                                                </div>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr><td height="20"></td></tr>
+                            <tr>
+                                <td>
+                                    <table border="0" cellpadding="0" cellspacing="0" width="100%">
+                                        <tr>
+                                            <td width="100%" align="center">
+                                                <table border="0" cellpadding="0" cellspacing="0">
+                                                    <tr>
+                                                        <td class="social" align="center" style="padding:10px">
+                                                            <a class="no-hover" target="_blank" href="https://facebook.com/realtyna/">
+                                                                <img width="20"  src="https://realtyna.com/newsletter/social/facebook.png" alt="facebook">
+                                                            </a>
+                                                        </td>
+                                                        <td class="social" align="center" style="padding:10px">
+                                                            <a class="no-hover" target="_blank" href="http://twitter.com/realtyna/" >
+                                                                <img width="20"  src="https://realtyna.com/newsletter/social/twitter.png" alt="twitter">
+                                                            </a>
+                                                        </td>
+                                                        <td class="social" align="center" style="padding:10px">
+                                                            <a class="no-hover" target="_blank" href="https://www.instagram.com/realtyna.idx/">
+                                                                <img width="20" src="https://realtyna.com/newsletter/social/instagram2.png" alt="instagram">
+                                                            </a>
+                                                        </td>
+                                                        <td class="social" align="center" style="padding:10px">
+                                                            <a class="no-hover" target="_blank" href="https://www.youtube.com/user/realtyna/">
+                                                                <img width="24" src="https://realtyna.com/newsletter/social/youtube.png" alt="youtube">
+                                                            </a>
+                                                        </td>
+                                                    </tr>
+                                                </table>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </td>
+                            </tr>
+                            <tr><td height="20"></td></tr>
+                            <tr>
+                                <td>
+                                    <!--signature-->
+                                    <div style="text-align: center;font-family: 'Roboto','Open Sans',sans-serif;font-size: 12px;font-weight: 400;color: #fff">
+                                        <p style="color: #fff">200 Continental Drive, Suite 401 <span style="display: block;color: #fff">Newark DE 19713 United States</span></p>
+                                    </div>
+                                    <div style="text-align:center;font-family: 'Roboto','Open Sans',sans-serif;font-size: 12px;font-weight: 400;color: #fff !important;margin-top: 15px">
+                                        <webversion>View web version</webversion>
+                                    </div>
+                                    <div style="text-align:center;font-family: 'Roboto','Open Sans',sans-serif;font-size: 12px;font-weight: 400;color: #fff !important;">
+                                        <strong>
+                                            <unsubscribe>Unsubscribe</unsubscribe>
+                                        </strong>
+                                    </div>
+                                    <!--/signature-->
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+</table>
+</body>
+</html>
